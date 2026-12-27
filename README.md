@@ -22,7 +22,18 @@ command apart, line up the columns and find out which NEs failed.
 - Keeps earlier results instead of overwriting them
 - Works on your own PC: the MML files are not sent anywhere
 
-Fast and light: about 2 seconds for a 196 MB file and 22 seconds for 2 GB, measured on one laptop.
+## Version 4.0 against 3.1
+
+Version 4.0 has a new parser written in Rust. The output files are the same as those of 3.1, byte for byte.
+
+| MML file | 3.1: time, memory | 4.0: time, memory |
+| --- | --- | --- |
+| 4G, 58 MB | 9.7 s, 321 MB | **0.7 s, 14 MB** |
+| 5G, 196 MB | 70 s, 908 MB | **2.0 s, 18 MB** |
+| 5G, 2.13 GB | not measured | **22 s, 33 MB** |
+| Installer | 20.4 MB | **12.6 MB** |
+
+Measured on one laptop (AMD Ryzen 7 5700U, 32 GB) with text output. Memory is the highest amount the parser itself used, without the window.
 
 ![Settings](docs/settings.png)
 
