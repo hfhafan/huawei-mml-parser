@@ -31,7 +31,7 @@ Version 4.0 has a new parser written in Rust. The output files are the same as t
 | 4G, 58 MB | 9.7 s, 321 MB | **0.7 s, 14 MB** |
 | 5G, 196 MB | 70 s, 908 MB | **2.0 s, 18 MB** |
 | 5G, 2.13 GB | not measured | **22 s, 33 MB** |
-| Installer | 20.4 MB | **12.6 MB** |
+| Installer | 20.4 MB | **13.6 MB** |
 
 Measured on one laptop (AMD Ryzen 7 5700U, 32 GB) with text output. Memory is the highest amount the parser itself used, without the window.
 
