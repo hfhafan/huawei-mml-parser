@@ -50,7 +50,7 @@ flowchart LR
 
 ## Status
 
-The pictures show version 4.0, which is not released yet. This page will say where to get it once it is.
+Version 4.0 is out: **[Download Huawei MML Parser](https://drive.google.com/drive/folders/1odvr5y3vjop8uLqyiTMMma6X9Z547Jxv)** (installer, no Python needed). The pictures show this version.
 
 ## Built with
 
